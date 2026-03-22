@@ -1,0 +1,10 @@
+ls
+sudo nano honey.py
+sudo python honey.py
+nmap (ip address) -p (port number)
+ssh-keygen -f ("host path") -R ([ip address]port number)
+ssh admin@(ipaddress) -p (port number)
+yes
+ls 
+whoami
+exit 
